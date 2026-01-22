@@ -149,13 +149,13 @@ export default function ProjectsPage() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
               {projects.map((project, index) => (
                 <a
+                key={project.title}
                 href="https://www.instagram.com/utc.x.steelmaster?igsh=MWR4azdyM3NlN2Z1eQ=="
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
               >
                 <motion.div
-                  key={index}
                   initial={{ opacity: 0, y: 50 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
